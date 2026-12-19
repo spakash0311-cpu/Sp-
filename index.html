@@ -1,150 +1,114 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shameer Cloth House</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f7f2;color:#203d32}
-header{background:#173c32;color:white;padding:24px 15px;text-align:center}
-header h1{margin:0;font-size:30px}
-header p{margin-bottom:0}
-nav{background:white;padding:15px;text-align:center;position:sticky;top:0;z-index:5}
-nav a{color:#173c32;text-decoration:none;font-weight:bold;margin:0 12px}
-.hero{text-align:center;padding:48px 18px;background:#e6eee7}
-.hero h2{font-size:32px}
-.hero p{font-size:17px;line-height:1.7;color:#333}
-button,.btn{background:#173c32;color:white;padding:13px 18px;border:0;border-radius:6px;text-decoration:none;cursor:pointer;display:inline-block;font-size:15px}
-.search{display:block;width:90%;max-width:500px;margin:22px auto;padding:13px;border:1px solid #bbb;border-radius:7px;font-size:16px}
-h2.section{text-align:center;margin:30px 10px}
-.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:15px;max-width:1100px;margin:auto}
-.card{background:white;padding:10px;border-radius:12px;box-shadow:0 2px 9px #00000010;text-align:center}
-.card img{width:100%;height:190px;object-fit:cover;border-radius:8px;background:#eee}
-.card h3{font-size:17px;margin:12px 0 8px}
-.price{font-weight:bold;color:#173c32;margin:10px}
-.order{width:100%;padding:11px 5px}
-.contact{text-align:center;padding:35px 15px;background:#e6eee7;line-height:1.8}
-footer{text-align:center;background:#173c32;color:white;padding:22px 10px}
-@media(min-width:700px){.products{grid-template-columns:repeat(4,minmax(0,1fr))}.card img{height:240px}.hero h2{font-size:42px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shameer Cloth House</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f5ef;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #d8b46a;
+      text-align: center;
+      padding: 28px 15px;
+    }
+    header h1 { margin: 0 0 10px; }
+    header p { color: white; margin: 0; }
+    .hero {
+      text-align: center;
+      padding: 35px 15px;
+      background: #e9dfcc;
+    }
+    .hero h2 { margin-top: 0; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .product {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 12px #00000015;
+      text-align: center;
+      padding-bottom: 18px;
+    }
+    .product img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+    .product h3 { margin: 15px 8px 8px; }
+    .product p { color: #666; }
+    .btn {
+      display: inline-block;
+      background: #167447;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: #111;
+      color: white;
+    }
+    footer a { color: #d8b46a; }
+  </style>
 </head>
 <body>
 
 <header>
-<h1>Shameer Cloth House</h1>
-<p>Quality Clothing • Style • Comfort</p>
+  <h1>Shameer Cloth House</h1>
+  <p>Style • Quality • Elegance</p>
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#products">Products</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<section class="hero" id="home">
-<h2>Dress with Confidence</h2>
-<p>Discover quality clothing for your everyday style.<br>
-Find your favourite clothes at Shameer Cloth House.</p>
-<a class="btn" href="#products">Explore Collection</a>
+<section class="hero">
+  <h2>Welcome to Our Clothing Store</h2>
+  <p>Discover clothing for your everyday style.</p>
+  <a class="btn" href="https://wa.me/923452525330">Order on WhatsApp</a>
 </section>
 
-<input class="search" id="search" placeholder="Search clothes..." oninput="filterProducts()">
+<section class="products">
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Casual T-shirt">
+    <h3>Casual T-Shirts</h3>
+    <p>Price on request</p>
+    <a class="btn" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Casual%20T-Shirts.">Order Now</a>
+  </div>
 
-<h2 class="section" id="products">Our Clothing Collection</h2>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=80" alt="Fashion clothing">
+    <h3>Fashion Wear</h3>
+    <p>Price on request</p>
+    <a class="btn" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Fashion%20Wear.">Order Now</a>
+  </div>
 
-<div class="products" id="productList">
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="Men's T-shirt">
-<h3>Men's T-Shirt</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Men’s T-Shirt')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=600&q=80" alt="Men's clothing">
-<h3>Men's Clothing</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Men’s Clothing')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=600&q=80" alt="Fashion collection">
-<h3>Fashion Collection</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Fashion Collection')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" alt="Casual wear">
-<h3>Casual Wear</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Casual Wear')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80" alt="Shirts">
-<h3>Shirts Collection</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Shirts Collection')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80" alt="Jackets">
-<h3>Jackets</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Jackets')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=600&q=80" alt="Clothing fabrics">
-<h3>Fabric Collection</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('Fabric Collection')">Order on WhatsApp</button>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Fashion outfits">
-<h3>New Arrivals</h3>
-<p class="price">Price: Contact us</p>
-<button class="order" onclick="order('New Arrivals')">Order on WhatsApp</button>
-</div>
-
-</div>
-
-<section class="contact" id="contact">
-<h2>Contact Us</h2>
-<p>Interested in our products? Place your order on WhatsApp.</p>
-<a class="btn" onclick="order('General Inquiry')" href="javascript:void(0)">Contact on WhatsApp</a>
-<p>Shameer Cloth House • Quality Clothing</p>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=80" alt="Jacket">
+    <h3>Jackets</h3>
+    <p>Price on request</p>
+    <a class="btn" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Jackets.">Order Now</a>
+  </div>
 </section>
 
 <footer>
-<p>© 2026 Shameer Cloth House</p>
-<p>Thank you for visiting our store!</p>
+  <p>Contact us to place your order.</p>
+  <p>WhatsApp: 03452525330</p>
+  <a href="https://wa.me/923452525330">Chat with us on WhatsApp</a>
+  <p>© 2026 Shameer Cloth House</p>
 </footer>
-
-<script>
-const WHATSAPP_NUMBER = "923452525330";
-
-function order(product){
-  if(WHATSAPP_NUMBER.includes("X")){
-    alert("Please add your WhatsApp number in the website code first.");
-    return;
-  }
-  const message = "Assalam-o-Alaikum! I want to order: " + product;
-  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank");
-}
-
-function filterProducts(){
-  const query = document.getElementById("search").value.toLowerCase();
-  document.querySelectorAll(".card").forEach(card => {
-    card.style.display = card.innerText.toLowerCase().includes(query) ? "" : "none";
-  });
-}
-</script>
 
 </body>
 </html>
