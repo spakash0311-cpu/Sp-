@@ -1,137 +1,273 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shameer Cloth House | Boys Fabric Collection</title>
+<title>SHAMEER CLOTH HOUSE | Premium Fabrics</title>
+<meta name="description" content="Explore premium boys fabric, cotton, wash and wear, and fabric rolls at Shameer Cloth House.">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --dark:#14251e;
-  --green:#216b4b;
-  --gold:#e5b95c;
-  --cream:#fffaf0;
+:root {
+  --green: #153b2c;
+  --gold: #d7b46a;
+  --cream: #f8f5ed;
+  --white: #ffffff;
+  --text: #202821;
 }
-body{
-  font-family:Arial,sans-serif;
-  background:#f7f5ef;
-  color:#202720;
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--text);
 }
-a{text-decoration:none}
-.topbar{
-  background:#10251c;color:white;text-align:center;
-  padding:10px;font-size:13px;
+a { text-decoration: none; }
+.topbar {
+  background: #0d251b;
+  color: #f3d58f;
+  text-align: center;
+  padding: 10px;
+  font-size: 12px;
+  letter-spacing: 1px;
 }
-header{
-  background:linear-gradient(135deg,#14251e,#286548);
-  color:white;padding:24px 16px 28px;text-align:center;
+header {
+  background: var(--green);
+  color: white;
+  padding: 24px 16px;
+  text-align: center;
 }
-.logo{
-  color:var(--gold);font-size:29px;font-weight:900;
-  letter-spacing:1px;
+.brand {
+  font-size: clamp(36px, 8vw, 58px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  line-height: 1;
+  color: var(--gold);
 }
-header p{margin-top:8px;color:#f4ead5}
-nav{
-  display:flex;justify-content:center;gap:20px;
-  flex-wrap:wrap;padding:15px;background:white;
-  border-bottom:1px solid #e8e1d2;
+.brand-sub {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 7px;
+  margin-top: 12px;
 }
-nav a{color:#193b2c;font-weight:bold;font-size:14px}
-.hero{
-  margin:18px auto;max-width:1100px;padding:34px 20px;
-  border-radius:18px;
-  background:linear-gradient(130deg,#173e2c,#397d57);
-  color:white;text-align:center;
+.brand-caption {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-top: 13px;
+  color: #e7e8df;
 }
-.hero .tag{
-  display:inline-block;background:#e5b95c;color:#17271e;
-  padding:7px 12px;border-radius:20px;font-size:12px;
-  font-weight:bold;margin-bottom:14px;
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  padding: 17px 12px;
+  background: white;
+  border-bottom: 1px solid #e7e0d2;
 }
-.hero h1{font-size:32px;line-height:1.4;margin-bottom:12px}
-.hero p{line-height:1.9;color:#f2f3eb}
-.hero .gold{color:#ffd87b}
-.btn{
-  display:inline-block;background:#e5b95c;color:#17271e;
-  padding:12px 19px;border-radius:9px;font-weight:bold;
-  margin-top:17px;border:none;cursor:pointer;
+nav a {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: bold;
 }
-.section{max-width:1100px;margin:30px auto;padding:0 16px}
-.section h2{font-size:24px;color:#173e2c;margin-bottom:8px}
-.sub{color:#6c756e;line-height:1.8;margin-bottom:18px}
-.search{
-  width:100%;padding:15px;border:1px solid #d9dfd8;
-  border-radius:12px;font-size:16px;outline:none;
-  background:white;margin-bottom:15px;
+.hero {
+  max-width: 1150px;
+  margin: 22px auto;
+  padding: 42px 22px;
+  border-radius: 16px;
+  background: linear-gradient(130deg, #153b2c, #315f45);
+  color: white;
+  text-align: center;
 }
-.search:focus{border-color:#216b4b}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}
-.filter{
-  border:1px solid #d6dfd7;background:white;
-  color:#214331;padding:10px 14px;border-radius:30px;
-  cursor:pointer;font-weight:bold;
+.eyebrow {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
-.filter.active{background:#216b4b;color:white}
-.grid{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
+.hero h1 {
+  font-size: clamp(28px, 6vw, 44px);
+  line-height: 1.2;
+  margin: 17px 0;
 }
-.card{
-  background:white;border-radius:15px;overflow:hidden;
-  border:1px solid #eae7df;
-  box-shadow:0 5px 18px #1b352510;
+.hero p {
+  color: #e5e9e1;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: auto;
 }
-.card img{
-  width:100%;height:175px;object-fit:cover;display:block;
-  background:#e8e6de;
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #18271e;
+  border: 0;
+  border-radius: 6px;
+  padding: 13px 18px;
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
 }
-.card-content{padding:14px}
-.badge{
-  display:inline-block;background:#e8f3e9;color:#216b4b;
-  font-size:11px;font-weight:bold;padding:6px 9px;
-  border-radius:20px;margin-bottom:9px;
+.section {
+  max-width: 1150px;
+  margin: 38px auto;
+  padding: 0 18px;
 }
-.card h3{font-size:17px;margin-bottom:8px;color:#193b2c}
-.card p{font-size:13px;line-height:1.8;color:#657067}
-.card .btn{
-  width:100%;text-align:center;padding:11px 7px;
-  font-size:13px;margin-top:12px;
+.section-title {
+  text-align: center;
+  color: var(--green);
+  font-size: 27px;
+  margin-bottom: 10px;
 }
-.info{
-  background:#fff;border-radius:15px;padding:22px;
-  border:1px solid #e9e3d6;line-height:2;
+.section-desc {
+  text-align: center;
+  color: #6c746d;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
 }
-.info strong{color:#216b4b}
-.contact{
-  background:#173e2c;color:white;padding:28px 20px;
-  text-align:center;border-radius:17px;margin:30px 0;
+.search {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd6c8;
+  background: white;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 15px;
+  outline-color: var(--green);
 }
-.contact h2{color:#ffda81;margin-bottom:10px}
-.contact p{line-height:1.9}
-footer{
-  background:#10251c;color:white;text-align:center;
-  padding:25px 15px;line-height:2;font-size:13px;
+.filters {
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
 }
-footer a{color:#ffd87b}
-.whatsapp{
-  position:fixed;bottom:17px;right:15px;z-index:10;
-  background:#168b51;color:white;border-radius:30px;
-  padding:13px 16px;font-weight:bold;
-  box-shadow:0 5px 18px #0003;font-size:14px;
+.filter {
+  background: white;
+  border: 1px solid #d7dacc;
+  border-radius: 30px;
+  padding: 10px 14px;
+  color: var(--green);
+  font-weight: bold;
+  cursor: pointer;
 }
-.empty{display:none;text-align:center;padding:30px;color:#777}
-@media(max-width:700px){
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .card img{height:135px}
-  .card-content{padding:10px}
-  .card h3{font-size:15px}
-  .hero h1{font-size:26px}
-  .section h2{font-size:21px}
+.filter.active {
+  background: var(--green);
+  color: white;
 }
-@media(max-width:380px){
-  .grid{grid-template-columns:1fr}
-  .card img{height:210px}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e9e3d7;
+  box-shadow: 0 5px 18px #14251e0d;
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background: #e7e3d8;
+}
+.card-content { padding: 16px; }
+.tag {
+  color: #356749;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.card h3 {
+  color: var(--green);
+  font-size: 18px;
+  margin: 10px 0;
+}
+.card p {
+  color: #6b726c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.price {
+  color: #997329;
+  font-weight: bold;
+  font-size: 14px;
+}
+.card .btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 12px;
+}
+.about {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #e8e0d3;
+  text-align: center;
+}
+.about p {
+  line-height: 1.9;
+  color: #626a63;
+  max-width: 700px;
+  margin: 12px auto 0;
+}
+.contact {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  border-radius: 14px;
+}
+.contact h2 { color: var(--gold); }
+.contact p { line-height: 1.8; }
+.contact-number {
+  font-size: 19px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+footer {
+  background: #0d251b;
+  color: white;
+  text-align: center;
+  padding: 25px 12px;
+  font-size: 12px;
+  line-height: 2;
+}
+footer span { color: var(--gold); }
+.whatsapp-float {
+  position: fixed;
+  right: 15px;
+  bottom: 16px;
+  z-index: 10;
+  background: #16884b;
+  color: white;
+  border-radius: 40px;
+  padding: 14px 17px;
+  font-weight: bold;
+  font-size: 13px;
+  box-shadow: 0 4px 15px #0003;
+}
+.empty {
+  display: none;
+  text-align: center;
+  padding: 25px;
+}
+@media (max-width: 720px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card img { height: 155px; }
+  .card-content { padding: 11px; }
+  .card h3 { font-size: 15px; }
+  .card .btn { padding: 11px 5px; font-size: 12px; }
+  .brand-sub { letter-spacing: 5px; }
+  nav { gap: 16px; }
+}
+@media (max-width: 380px) {
+  .grid { grid-template-columns: 1fr; }
+  .card img { height: 220px; }
 }
 </style>
 </head>
@@ -139,148 +275,160 @@ footer a{color:#ffd87b}
 <body>
 
 <div class="topbar">
-  بوائز کپڑوں کے تھان • اسٹاک کی معلومات WhatsApp پر حاصل کریں
+  PREMIUM FABRICS | BOYS WEAR | WHOLESALE ENQUIRIES
 </div>
 
 <header>
-  <div class="logo">SHAMEER</div>
-  <h2 style="margin-top:5px">CLOTH HOUSE</h2>
-  <p>Quality Fabric • Boys Collection • Wholesale Enquiries</p>
+  <div class="brand">SHAMEER</div>
+  <div class="brand-sub">CLOTH HOUSE</div>
+  <div class="brand-caption">QUALITY FABRICS · TIMELESS STYLE</div>
 </header>
 
 <nav>
-  <a href="#home">Home</a>
-  <a href="#collection">Collection</a>
-  <a href="#about">About Us</a>
-  <a href="#contact">Contact</a>
+  <a href="#home">HOME</a>
+  <a href="#collection">COLLECTION</a>
+  <a href="#about">ABOUT US</a>
+  <a href="#contact">CONTACT</a>
 </nav>
 
 <section class="hero" id="home">
-  <span class="tag">BOYS FABRIC COLLECTION</span>
-  <h1>اپنے پسندیدہ کپڑے<br><span class="gold">ایک ہی جگہ تلاش کریں</span></h1>
+  <div class="eyebrow">WELCOME TO SHAMEER CLOTH HOUSE</div>
+  <h1>Premium Fabrics.<br>Timeless Style.</h1>
   <p>
-    بوائز کپڑوں کے تھان اور مختلف اقسام کے فیبرک کے لیے
-    ہماری کلیکشن دیکھیں۔<br>
-    اسٹاک، رنگ اور ریٹ معلوم کرنے کے لیے WhatsApp پر رابطہ کریں۔
+    Discover our fabric collection for boys wear, cotton,
+    wash and wear, and more. Contact us for available stock,
+    fabric colours, prices, and wholesale enquiries.
   </p>
-  <a class="btn" href="https://wa.me/923452525330?text=السلام%20علیکم،%20مجھے%20کپڑے%20کے%20اسٹاک%20کی%20معلومات%20چاہیے۔">
-    WhatsApp پر رابطہ کریں
+  <a class="btn" href="#collection">EXPLORE COLLECTION</a>
+  <br>
+  <a class="btn" href="https://wa.me/923452525330?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20know%20about%20your%20fabric%20stock.">
+    CONTACT ON WHATSAPP
   </a>
 </section>
 
 <section class="section" id="collection">
-  <h2>ہماری فیبرک کلیکشن</h2>
-  <p class="sub">سرچ کریں، کیٹیگری منتخب کریں اور اپنی پسند کا کپڑا پوچھیں۔</p>
+  <h2 class="section-title">OUR FABRIC COLLECTION</h2>
+  <p class="section-desc">
+    Explore our fabric categories and contact us for current prices and stock availability.
+  </p>
 
   <input class="search" id="search" type="search"
-  placeholder="🔍 کپڑے یا کیٹیگری کا نام تلاش کریں...">
+    placeholder="Search fabrics, cotton, boys wear...">
 
   <div class="filters">
-    <button class="filter active" data-category="all">تمام کلیکشن</button>
-    <button class="filter" data-category="cotton">کاٹن</button>
-    <button class="filter" data-category="wash">واش اینڈ ویئر</button>
-    <button class="filter" data-category="boys">بوائز فیبرک</button>
-    <button class="filter" data-category="other">دیگر کپڑے</button>
+    <button class="filter active" data-category="all">All Fabrics</button>
+    <button class="filter" data-category="boys">Boys Wear</button>
+    <button class="filter" data-category="cotton">Cotton</button>
+    <button class="filter" data-category="wash">Wash & Wear</button>
+    <button class="filter" data-category="other">Other Fabrics</button>
   </div>
 
   <div class="grid" id="products">
 
-    <article class="card" data-category="cotton">
-      <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=80" alt="Cotton fabric">
+    <article class="card" data-category="boys">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80" alt="Casual clothing">
       <div class="card-content">
-        <span class="badge">COTTON</span>
-        <h3>کاٹن فیبرک</h3>
-        <p>کاٹن کپڑے کی دستیابی، رنگ اور تھان کی تفصیل پوچھیں۔</p>
-        <a class="btn order" data-product="کاٹن فیبرک" href="#">ریٹ معلوم کریں</a>
+        <div class="tag">BOYS COLLECTION</div>
+        <h3>Boys Wear Fabric</h3>
+        <p>Explore fabric options for boys wear and ask about available stock.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="Boys Wear Fabric" href="#">ASK FOR PRICE</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="cotton">
+      <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=700&q=80" alt="Cotton textiles">
+      <div class="card-content">
+        <div class="tag">COTTON COLLECTION</div>
+        <h3>Cotton Fabric</h3>
+        <p>Ask us about available cotton fabric, colours, and roll quantities.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="Cotton Fabric" href="#">ASK FOR PRICE</a>
       </div>
     </article>
 
     <article class="card" data-category="wash">
       <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=80" alt="Fabric material">
       <div class="card-content">
-        <span class="badge">WASH & WEAR</span>
-        <h3>واش اینڈ ویئر</h3>
-        <p>مختلف رنگوں اور کپڑے کے اسٹاک کی معلومات حاصل کریں۔</p>
-        <a class="btn order" data-product="واش اینڈ ویئر" href="#">ریٹ معلوم کریں</a>
-      </div>
-    </article>
-
-    <article class="card" data-category="boys">
-      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80" alt="Boys clothing fabric">
-      <div class="card-content">
-        <span class="badge">BOYS COLLECTION</span>
-        <h3>بوائز کلیکشن</h3>
-        <p>بوائز کپڑوں کے لیے دستیاب فیبرک اور اسٹاک پوچھیں۔</p>
-        <a class="btn order" data-product="بوائز کلیکشن" href="#">ریٹ معلوم کریں</a>
+        <div class="tag">WASH & WEAR</div>
+        <h3>Wash & Wear Fabric</h3>
+        <p>Contact us for fabric details, colours, availability, and prices.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="Wash and Wear Fabric" href="#">ASK FOR PRICE</a>
       </div>
     </article>
 
     <article class="card" data-category="other">
-      <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80" alt="Textile material">
-      <div class="card-content">
-        <span class="badge">FABRIC STOCK</span>
-        <h3>فیبرک اسٹاک</h3>
-        <p>تھان، دستیاب اقسام اور مقدار کے بارے میں رابطہ کریں۔</p>
-        <a class="btn order" data-product="فیبرک اسٹاک" href="#">اسٹاک پوچھیں</a>
-      </div>
-    </article>
-
-    <article class="card" data-category="cotton">
       <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=700&q=80" alt="Textile collection">
       <div class="card-content">
-        <span class="badge">NEW ARRIVALS</span>
-        <h3>نیا اسٹاک</h3>
-        <p>نئے کپڑوں اور دستیاب رنگوں کی تازہ معلومات حاصل کریں۔</p>
-        <a class="btn order" data-product="نیا اسٹاک" href="#">معلومات لیں</a>
+        <div class="tag">FABRIC STOCK</div>
+        <h3>Fabric Rolls</h3>
+        <p>Ask about fabric rolls, available stock, and wholesale quantities.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="Fabric Rolls" href="#">CHECK STOCK</a>
       </div>
     </article>
 
     <article class="card" data-category="boys">
-      <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80" alt="Kids clothing">
+      <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80" alt="Kids fashion">
       <div class="card-content">
-        <span class="badge">BOYS FABRIC</span>
-        <h3>بوائز فیبرک اسٹاک</h3>
-        <p>اپنی ضرورت کے مطابق کپڑے کی قسم اور مقدار پوچھیں۔</p>
-        <a class="btn order" data-product="بوائز فیبرک اسٹاک" href="#">WhatsApp کریں</a>
+        <div class="tag">BOYS FABRICS</div>
+        <h3>Everyday Collection</h3>
+        <p>Find out which fabrics are available for your clothing needs.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="Everyday Collection" href="#">ASK FOR PRICE</a>
+      </div>
+    </article>
+
+    <article class="card" data-category="other">
+      <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80" alt="Textile materials">
+      <div class="card-content">
+        <div class="tag">NEW STOCK</div>
+        <h3>New Arrivals</h3>
+        <p>Contact us to learn about new fabric arrivals and current stock.</p>
+        <div class="price">Price on Request</div>
+        <a class="btn order" data-product="New Arrivals" href="#">VIEW AVAILABILITY</a>
       </div>
     </article>
 
   </div>
-  <div class="empty" id="empty">کوئی نتیجہ نہیں ملا۔ دوسرا نام تلاش کریں۔</div>
+
+  <div class="empty" id="empty">No matching products found.</div>
 </section>
 
 <section class="section" id="about">
-  <div class="info">
-    <h2>Shameer Cloth House کے بارے میں</h2>
+  <div class="about">
+    <h2 class="section-title">ABOUT SHAMEER CLOTH HOUSE</h2>
     <p>
-      ہم بوائز فیبرک اور کپڑوں کے اسٹاک کے بارے میں معلومات فراہم کرنے
-      کے لیے یہ آن لائن کلیکشن پیش کر رہے ہیں۔
-      دستیاب اقسام، رنگ، تھان اور ریٹ جاننے کے لیے براہِ راست رابطہ کریں۔
+      We showcase fabric options for boys wear and other clothing needs.
+      Contact us directly for current stock, available colours,
+      fabric details, prices, and wholesale enquiries.
     </p>
   </div>
 </section>
 
 <section class="section" id="contact">
   <div class="contact">
-    <h2>آرڈر یا ریٹ معلوم کرنا ہے؟</h2>
-    <p>WhatsApp پر پیغام بھیجیں اور کپڑے کے اسٹاک کی تفصیل پوچھیں۔</p>
-    <p style="margin-top:10px">📱 03452525330</p>
-    <a class="btn" href="https://wa.me/923452525330?text=السلام%20علیکم،%20مجھے%20کپڑے%20کے%20اسٹاک%20اور%20ریٹ%20کی%20معلومات%20چاہیے۔">
-      السلام علیکم — WhatsApp پر رابطہ کریں
+    <h2>NEED FABRIC OR WHOLESALE PRICES?</h2>
+    <p>Message us on WhatsApp for product details and stock availability.</p>
+    <p class="contact-number">03452525330</p>
+    <a class="btn" href="https://wa.me/923452525330?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20know%20about%20your%20fabric%20stock%20and%20prices.">
+      CHAT ON WHATSAPP
     </a>
   </div>
 </section>
 
 <footer>
   <strong>SHAMEER CLOTH HOUSE</strong>
-  <p>Quality Fabric • Boys Collection</p>
-  <p>WhatsApp: 03452525330</p>
-  <p>© 2026 Shameer Cloth House</p>
+  <div>Premium Fabrics | Boys Wear | Fabric Rolls</div>
+  <div>WhatsApp: <span>03452525330</span></div>
+  <div>© 2026 SHAMEER CLOTH HOUSE</div>
 </footer>
 
-<a class="whatsapp"
-href="https://wa.me/923452525330?text=السلام%20علیکم،%20مجھے%20کپڑے%20کے%20اسٹاک%20کی%20معلومات%20چاہیے۔">
-  WhatsApp پر آرڈر
+<a class="whatsapp-float"
+ href="https://wa.me/923452525330?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20know%20about%20your%20fabric%20stock."
+ target="_blank" rel="noopener">
+  WHATSAPP ORDER
 </a>
 
 <script>
@@ -288,22 +436,24 @@ const search = document.getElementById('search');
 const cards = [...document.querySelectorAll('.card')];
 const filters = [...document.querySelectorAll('.filter')];
 const empty = document.getElementById('empty');
-let category = 'all';
+let selectedCategory = 'all';
 
 function updateProducts() {
-  const term = search.value.trim().toLowerCase();
-  let count = 0;
+  const term = search.value.toLowerCase().trim();
+  let visible = 0;
 
   cards.forEach(card => {
     const matchesText = card.innerText.toLowerCase().includes(term);
     const matchesCategory =
-      category === 'all' || card.dataset.category === category;
+      selectedCategory === 'all' ||
+      card.dataset.category === selectedCategory;
+    const show = matchesText && matchesCategory;
 
-    card.style.display = matchesText && matchesCategory ? '' : 'none';
-    if (matchesText && matchesCategory) count++;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
   });
 
-  empty.style.display = count ? 'none' : 'block';
+  empty.style.display = visible ? 'none' : 'block';
 }
 
 search.addEventListener('input', updateProducts);
@@ -312,15 +462,19 @@ filters.forEach(button => {
   button.addEventListener('click', () => {
     filters.forEach(item => item.classList.remove('active'));
     button.classList.add('active');
-    category = button.dataset.category;
+    selectedCategory = button.dataset.category;
     updateProducts();
   });
 });
 
 document.querySelectorAll('.order').forEach(link => {
   const product = link.dataset.product;
-  const message = `السلام علیکم، مجھے ${product} کے اسٹاک اور ریٹ کی معلومات چاہیے۔`;
-  link.href = 'https://wa.me/923452525330?text=' + encodeURIComponent(message);
+  const message =
+    `Assalam-o-Alaikum, I would like to know about ${product}, its available stock, and prices.`;
+  link.href =
+    'https://wa.me/923452525330?text=' + encodeURIComponent(message);
+  link.target = '_blank';
+  link.rel = 'noopener';
 });
 </script>
 
