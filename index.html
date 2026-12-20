@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SHAMEER CLOTH HOUSE | Premium Fabrics</title>
-<meta name="description" content="Premium fabrics and suits at SHAMEER CLOTH HOUSE. Order on WhatsApp.">
+<meta name="description" content="Premium fabrics and suits at SHAMEER CLOTH HOUSE. All variety available. Order on WhatsApp.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--gold:#d6b36a;--gold2:#f0d394;--bg:#090909;--panel:#141414;--line:#2c261b;--muted:#b8b3a8;--r:22px}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+body{background:radial-gradient(circle at top,#1a150c 0,#090909 45%);background-attachment:fixed;color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
 a{text-decoration:none;color:inherit}
 
 header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(9,9,9,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
@@ -25,14 +25,15 @@ header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-betwe
 .hero-text{padding:30px 10px 10px}
 .eyebrow{color:var(--gold);letter-spacing:4px;font-size:11px}
 .hero-text h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(28px,6vw,52px);line-height:1.2;margin:10px 0 14px}
-.hero-text h1 span{color:var(--gold)}
+.hero-text h1 span{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-text p{max-width:520px;margin:0 auto 24px;color:#d8d4cb;font-size:15px}
 .btn{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111;font-weight:800;font-size:13px;letter-spacing:1.5px;padding:14px 30px;border-radius:50px;transition:.25s;box-shadow:0 8px 24px rgba(214,179,106,.25)}
 .btn:hover{transform:translateY(-2px)}
 
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:34px 0 10px}
-.feature{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 10px;text-align:center}
-.feature b{display:block;font-size:24px;margin-bottom:4px}
+.feature{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px 8px;text-align:center;transition:.3s}
+.feature:hover{border-color:var(--gold);transform:translateY(-3px)}
+.feature b{display:block;font-size:26px;margin-bottom:4px}
 .feature span{font-size:12px;color:var(--muted)}
 
 .section{padding:50px 0 20px}
@@ -42,12 +43,13 @@ header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-betwe
 .heading p{color:var(--muted);font-size:13px;margin-top:6px}
 
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.product{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.3s}
-.product:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 14px 34px rgba(214,179,106,.12)}
+.product{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.3s}
+.product:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 14px 34px rgba(214,179,106,.14)}
 .product img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:linear-gradient(145deg,#2a251b,#0f0f0f)}
+.tag{position:absolute;top:10px;left:10px;background:rgba(9,9,9,.78);border:1px solid var(--gold);color:var(--gold);font-size:10px;font-weight:bold;padding:4px 10px;border-radius:50px;letter-spacing:1px}
 .info{padding:14px}
 .info small{color:var(--gold);font-size:9px;letter-spacing:2px}
-.info h3{font-family:Georgia,serif;font-weight:500;font-size:17px;margin:4px 0}
+.info h3{font-family:Georgia,serif;font-weight:500;font-size:16px;margin:4px 0}
 .price{color:#eee2c5;font-size:12px;margin-top:6px}
 .discount{color:#aaa49a;font-size:11px;margin-bottom:12px}
 .order{display:block;text-align:center;border:1px solid #5a4d33;color:var(--gold);padding:10px 6px;font-size:11px;font-weight:bold;border-radius:50px;transition:.25s}
@@ -56,9 +58,19 @@ header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-betwe
 .banner{margin:40px 0 10px}
 .banner img{width:100%;display:block;border-radius:var(--r);border:1px solid var(--line);box-shadow:0 12px 40px rgba(0,0,0,.6)}
 
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 10px;text-align:center}
+.step b{display:block;font-size:28px;margin-bottom:6px}
+.step span{font-size:12px;color:#cfcac0}
+
 .about{margin:40px 0 20px;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:40px 7%;text-align:center}
 .about h2{font-family:Georgia,serif;font-weight:500;color:var(--gold);font-size:28px;margin-bottom:10px}
 .about p{max-width:620px;margin:auto;color:#c9c5bc;font-size:14px}
+
+.contact{margin:20px 0;text-align:center;background:linear-gradient(135deg,#1c1709,#11100d);border:1px solid var(--gold);border-radius:28px;padding:34px 6%}
+.contact h2{font-family:Georgia,serif;font-weight:500;font-size:26px;margin-bottom:8px}
+.contact p{color:#d8d4cb;font-size:14px;margin-bottom:18px}
+.contact .btn{background:#25D366;color:#fff;box-shadow:0 8px 24px rgba(37,211,102,.25)}
 
 footer{text-align:center;color:#999;font-size:11px;padding:30px 15px 90px}
 footer strong{color:var(--gold);letter-spacing:2px}
@@ -67,10 +79,10 @@ footer strong{color:var(--gold);letter-spacing:2px}
 
 @media(min-width:800px){
   .products{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-  .features span{font-size:14px}
+  .features span,.step span{font-size:14px}
 }
 @media(max-width:380px){
-  .products{gap:10px}.info{padding:10px}.info h3{font-size:15px}
+  .products{gap:10px}.info{padding:10px}.info h3{font-size:14px}
 }
 </style>
 </head>
@@ -78,7 +90,7 @@ footer strong{color:var(--gold);letter-spacing:2px}
 
 <header>
   <a class="logo" href="#">SHAMEER<span>CLOTH HOUSE</span></a>
-  <a class="nav" href="https://wa.me/923452525330?text=Hello%20SHAMEER%20CLOTH%20HOUSE">CONTACT US</a>
+  <a class="nav" href="https://wa.me/923452525330?text=Hello%20SHAMEER%20CLOTH%20HOUSE">💬 CONTACT US</a>
 </header>
 
 <main class="wrap">
@@ -86,10 +98,10 @@ footer strong{color:var(--gold);letter-spacing:2px}
   <section class="hero">
     <img class="hero-img" src="file_000000000938821197848f307bbce7f0.png" alt="SHAMEER CLOTH HOUSE">
     <div class="hero-text">
-      <div class="eyebrow">STYLE • QUALITY • ELEGANCE</div>
+      <div class="eyebrow">✨ STYLE • QUALITY • ELEGANCE ✨</div>
       <h1>Timeless Style, <span>Premium Fabrics</span></h1>
-      <p>Discover our carefully selected fabrics and premium suit collection.</p>
-      <a class="btn" href="#collection">EXPLORE COLLECTION</a>
+      <p>👔 Discover our carefully selected fabrics and premium suit collection. Every piece chosen with love. 💛</p>
+      <a class="btn" href="#collection">🛍️ EXPLORE COLLECTION</a>
     </div>
   </section>
 
@@ -101,54 +113,106 @@ footer strong{color:var(--gold);letter-spacing:2px}
 
   <section class="section" id="collection">
     <div class="heading">
-      <small>OUR COLLECTION</small>
+      <small>👑 OUR COLLECTION 👑</small>
       <h2>Featured Fabrics</h2>
-      <p>Explore our collection and contact us for prices and offers.</p>
+      <p>🌟 Explore our collection and contact us for prices and offers.</p>
     </div>
 
     <div class="products">
 
       <article class="product">
-        <img src="uptime.jpg" alt="UP-TIME fabric suit" loading="lazy">
+        <span class="tag">✨ NEW</span>
+        <img src="file_000000008c608211b3c6a6a85b367d65.png" alt="Fabric design 1" loading="lazy">
         <div class="info">
-          <small>FEATURED BRAND</small>
-          <h3>UP-TIME Suit</h3>
-          <p class="price">Price on Request</p>
-          <p class="discount">Ask us about available discounts.</p>
-          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20the%20UP-TIME%20Suit.">INQUIRE ON WHATSAPP</a>
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%201.">💬 INQUIRE ON WHATSAPP</a>
         </div>
       </article>
 
       <article class="product">
-        <img src="suit2.jpg" alt="J. DAD fabric suit" loading="lazy">
+        <span class="tag">🔥 HOT</span>
+        <img src="file_000000006240821187bfaf9ecc06d873.png" alt="Fabric design 2" loading="lazy">
         <div class="info">
-          <small>FEATURED BRAND</small>
-          <h3>J. DAD Suit</h3>
-          <p class="price">Price on Request</p>
-          <p class="discount">Ask us about available discounts.</p>
-          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20the%20J.%20DAD%20Suit.">INQUIRE ON WHATSAPP</a>
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%202.">💬 INQUIRE ON WHATSAPP</a>
         </div>
       </article>
 
       <article class="product">
-        <img src="suit3.jpg" alt="Premium fabric collection" loading="lazy">
+        <span class="tag">✨ NEW</span>
+        <img src="file_00000000295c821197be4c94e548f330.png" alt="Fabric design 3" loading="lazy">
         <div class="info">
-          <small>NEW COLLECTION</small>
-          <h3>Premium Suit</h3>
-          <p class="price">Price on Request</p>
-          <p class="discount">Ask us about available discounts.</p>
-          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20the%20Premium%20Suit.">INQUIRE ON WHATSAPP</a>
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%203.">💬 INQUIRE ON WHATSAPP</a>
         </div>
       </article>
 
       <article class="product">
-        <img src="suit4.jpg" alt="Latest fabric collection" loading="lazy">
+        <span class="tag">🔥 HOT</span>
+        <img src="file_0000000006548211aabc8238d0b94947.png" alt="Fabric design 4" loading="lazy">
         <div class="info">
-          <small>MORE TO DISCOVER</small>
-          <h3>Latest Fabrics</h3>
-          <p class="price">Price on Request</p>
-          <p class="discount">Ask us about available discounts.</p>
-          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20please%20share%20your%20latest%20fabric%20collection.">INQUIRE ON WHATSAPP</a>
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%204.">💬 INQUIRE ON WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <span class="tag">✨ NEW</span>
+        <img src="file_00000000f43082118e0da41f1c62e798.png" alt="Fabric design 5" loading="lazy">
+        <div class="info">
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%205.">💬 INQUIRE ON WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <span class="tag">🔥 HOT</span>
+        <img src="file_00000000754c82119b93fef024173cc1.png" alt="Fabric design 6" loading="lazy">
+        <div class="info">
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%206.">💬 INQUIRE ON WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <span class="tag">✨ NEW</span>
+        <img src="file_0000000005ac8211a13cad116c330374.png" alt="Fabric design 7" loading="lazy">
+        <div class="info">
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%207.">💬 INQUIRE ON WHATSAPP</a>
+        </div>
+      </article>
+
+      <article class="product">
+        <span class="tag">🔥 HOT</span>
+        <img src="file_0000000088b4821180d2948ab4d0a605.png" alt="Fabric design 8" loading="lazy">
+        <div class="info">
+          <small>🧵 COLLECTION</small>
+          <h3>All Variety Available ✨</h3>
+          <p class="price">💰 Price on Request</p>
+          <p class="discount">🎁 Ask us about discounts.</p>
+          <a class="order" href="https://wa.me/923452525330?text=Hello%2C%20I%20am%20interested%20in%20Design%208.">💬 INQUIRE ON WHATSAPP</a>
         </div>
       </article>
 
@@ -159,16 +223,34 @@ footer strong{color:var(--gold);letter-spacing:2px}
     <img src="file_00000000bba08211b29601a629b34dba.png" alt="SHAMEER CLOTH HOUSE collection" loading="lazy">
   </section>
 
+  <section class="section">
+    <div class="heading">
+      <small>📦 SIMPLE &amp; EASY</small>
+      <h2>How To Order</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>👀</b><span>1. Pick your favourite design</span></div>
+      <div class="step"><b>💬</b><span>2. Tap the WhatsApp button</span></div>
+      <div class="step"><b>🎉</b><span>3. Get price &amp; offers instantly</span></div>
+    </div>
+  </section>
+
   <section class="about">
-    <h2>Our Story</h2>
+    <h2>💛 Our Story</h2>
     <p>Welcome to SHAMEER CLOTH HOUSE, your destination for quality fabrics and stylish suits. Contact us to learn more about our collection, availability and special offers.</p>
+  </section>
+
+  <section class="contact">
+    <h2>📞 Have a Question?</h2>
+    <p>Message us on WhatsApp and we will reply as soon as possible. 😊</p>
+    <a class="btn" href="https://wa.me/923452525330?text=Hello%20SHAMEER%20CLOTH%20HOUSE">💬 CHAT ON WHATSAPP</a>
   </section>
 
 </main>
 
 <footer>
   <strong>SHAMEER CLOTH HOUSE</strong>
-  <p>Quality Fabrics. Timeless Style.</p>
+  <p>Quality Fabrics. Timeless Style. 💛</p>
   <p>© 2026 SHAMEER CLOTH HOUSE. All rights reserved.</p>
 </footer>
 
